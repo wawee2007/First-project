@@ -4,7 +4,7 @@
       <q-input
         filled
         v-model="name"
-        label="Your name(ชื่อ) *"
+        label="Your name(ชื่อ1-นามสกุล) *"
         hint="Name and surname"
         lazy-rules
         :rules="[val => (val && val.length > 0) || 'Please type something']"
@@ -14,7 +14,7 @@
         filled
         type="number"
         v-model.number="age"
-        label="Your age(อายุ) *"
+        label="Your age(อายุเท่าไหร่) *"
         lazy-rules
         :rules="[
           val => (val !== null && val !== '') || 'Please type your age',
@@ -22,7 +22,7 @@
         ]"
       />
 
-      <q-toggle v-model="accept" label="I accept the license and terms(ฉันยอมรับเงื่อนไข)" />
+      <q-toggle v-model="accept" label="I accept the license and terms(ฉันยอมรับเงื่อนไขไหม)" />
 
       <div>
         <q-btn label="Submit" type="submit" color="primary" />
@@ -37,6 +37,7 @@
     </q-form>
   </div>
 </template>
+
 <script setup>
 //import { useQuasar } from 'quasar'
 import { ref } from 'vue'
@@ -53,7 +54,7 @@ function onSubmit() {
       color: 'red-5',
       textColor: 'white',
       icon: 'warning',
-      message: 'You need to accept the license and terms first'
+      message: 'You need to accept the license'
     })
   } else {
     $q.notify({
