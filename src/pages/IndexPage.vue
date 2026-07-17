@@ -1,7 +1,7 @@
 <template>
   <div class="q-pa-md" style="max-width: 400px">
-  <q-form @submit="onSubmit" @reset="onReset" class="q-gutter-md">
-    <q-input
+    <q-form @submit="onSubmit" @reset="onReset" class="q-gutter-md">
+      <q-input
       filled
       v-model="name"
       label="Your name *"
@@ -36,7 +36,7 @@
     </div>
   </q-form>
 </div>
-
+</template>
 <script setup>
 //
 </script>
